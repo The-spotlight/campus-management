@@ -1,0 +1,43 @@
+# 依赖目录
+node_modules
+npm-debug.log
+yarn-error.log
+
+# 构建产物
+dist
+build
+.output
+
+# 开发工具
+.git
+.gitignore
+.idea
+.vscode
+.DS_Store
+
+# 文档和配置文件（保留必要的）
+# README.md
+# package.json
+# package-lock.json
+
+# 环境文件
+.env
+.env.local
+.env.*.local
+
+# 测试文件
+coverage
+.nyc_output
+
+# 日志文件
+*.log
+logs
+
+# 临时文件
+tmp
+temp
+*.tmp
+
+# 其他
+项目描述.txt
+result.md
